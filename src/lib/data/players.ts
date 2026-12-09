@@ -997,9 +997,9 @@ export const players: Array<Player> = [
   },
   {
     slug: 'nipan',
-    tag: 'Nipannn',
+    tag: 'Nipan',
     countryCode: 'cl',
-    slippiConnectCodes: ['RASH#781'],
+    slippiConnectCodes: ['NIPA#701', 'RASH#781'],
   },
   {
     slug: 'osaka',
@@ -2758,5 +2758,10 @@ export const players: Array<Player> = [
     tag: 'luferanha',
     countryCode: 'br',
     slippiConnectCodes: ['LUFE#842'],
+  },
+  {
+    slug: 'loser1',
+    tag: 'loser',
+    slippiConnectCodes: ['HATE#756'],
   },
 ];
